@@ -1,0 +1,71 @@
+/*Estilo de letra Momo Signature desde archivo bajado*/
+@font-face {
+  font-family: Momo;
+  src: url(../assets/Fuente/MomoSignature-Regular.ttf);
+}
+
+/* Reset con selector universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Momo;
+}
+
+/* SELECTORES DE CLASE*/
+
+/* Estilo para encabezado de inicio*/
+.encabezado_inicio {
+  background-color: #dff7e5; /*Color de fondo*/
+}
+
+/* Estilo para encabezado de contactos*/
+.encabezado_contacto {
+  background-color: #f7dfe1; /*Color de fondo*/
+}
+
+/*Estilo para navegadores*/
+a {
+  text-decoration: none;
+  color: #007acc;
+  font-size: 24px;
+  font: weight 400px;
+}
+
+
+/* Selectores de etiquetas*/
+
+body {
+  background-color: #f5f8fc; /*Color de fondo*/
+  color: #333;
+}
+
+/* Encabezado */
+header {
+  background-color: #dfe8f7; /*Color de fondo*/
+}
+
+ /*Títulos H1*/
+h1 {
+  color: #333333;
+}
+
+/* Eliminando puntos de los navegadores*/
+ul {
+  list-style: none;
+}
+
+/*Imagen*/
+img {
+  height: 25vw; 
+}
+
+/*Article*/
+article {
+  background-color: white; /*Color de fondo*/
+}
+
+/* Pie de página */
+footer {
+  background-color: #dfe8f7; /*Color de fondo*/
+}
